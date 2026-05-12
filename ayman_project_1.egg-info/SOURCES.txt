@@ -1,0 +1,6 @@
+setup.py
+ayman_project_1.egg-info/PKG-INFO
+ayman_project_1.egg-info/SOURCES.txt
+ayman_project_1.egg-info/dependency_links.txt
+ayman_project_1.egg-info/requires.txt
+ayman_project_1.egg-info/top_level.txt
